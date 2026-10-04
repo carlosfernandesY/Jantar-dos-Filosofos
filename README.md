@@ -1,0 +1,1 @@
+Esse foi um projeto criado para a disciplina de sistemas operacionais, que busca estabelecer uma resolução para o problema de concorrência de threads que pode ocorrer com recursos compartilhado entre si Essa resolução utiliza mutex como meio para acessar e sair da zona crítica.
